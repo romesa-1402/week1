@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!-- Week 1: Introduction to HTML Structure & Basic Tags -->
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 1 - HTML Structure & Basic Tags</title>
+
+  <!-- INTERNAL CSS: styles written inside the <style> tag -->
+  <style>
+    body {
+      background-color: #eef3f1;
+      color: #1f2d2a;
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    h1 {
+      background-color: #14463c;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px;
+      border-radius: 6px;
+    }
+
+    h2 {
+      color: #14463c;
+      border-bottom: 3px solid #e0a526;
+      padding-bottom: 6px;
+    }
+
+    .intro {
+      background-color: #ffffff;
+      border: 2px solid #14463c;
+      padding: 16px;
+    }
+
+    .note {
+      background-color: #fff6dc;
+      border-left: 8px solid #e0a526;
+      padding: 12px 16px;
+    }
+
+    .dashed-box {
+      border: 3px dashed #b5483a;
+      padding: 14px;
+      background-color: #ffffff;
+    }
+
+    .double-box {
+      border: 6px double #14463c;
+      padding: 14px;
+      background-color: #ffffff;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      padding: 12px;
+      background-color: #14463c;
+      color: #ffffff;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Main heading -->
+  <h1>My First Static Web Page</h1>
+
+  <!-- Introduction (uses internal CSS class) -->
+  <h2>Introduction</h2>
+  <p class="intro">
+    Welcome! This page is my Week 1 assignment. It shows the basic skeleton of an
+    HTML document: the <b>head</b>, the <b>body</b>, the <b>title</b>, headings and
+    paragraphs, along with background colors, text formatting and borders.
+  </p>
+
+  <!-- Document structure -->
+  <h2>Basic Structure of an HTML Document</h2>
+  <p>
+    Every HTML page is built from a few essential tags:
+  </p>
+  <ul>
+    <li><code>&lt;html&gt;</code> wraps the whole page.</li>
+    <li><code>&lt;head&gt;</code> holds information about the page, such as the title.</li>
+    <li><code>&lt;title&gt;</code> sets the text shown on the browser tab.</li>
+    <li><code>&lt;body&gt;</code> holds everything visible on the page.</li>
+    <li><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code> are headings; <code>&lt;p&gt;</code> is a paragraph.</li>
+  </ul>
+
+  <!-- Headings h1 - h6 -->
+  <h2>Heading Levels</h2>
+  <h1 style="font-size: 32px; background-color: transparent; color: #1f2d2a; text-align: left; padding: 0;">Heading 1</h1>
+  <h2 style="border-bottom: none;">Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6</h6>
+
+  <!-- Text formatting -->
+  <h2>Text Formatting</h2>
+  <p>
+    <b>Bold text</b>, <i>italic text</i>, <u>underlined text</u>,
+    <mark>highlighted text</mark>, <del>deleted text</del>, <ins>inserted text</ins>,
+    H<sub>2</sub>O (subscript) and x<sup>2</sup> (superscript).
+  </p>
+
+  <!-- INLINE CSS: styles written directly in the style attribute -->
+  <h2>Inline Styling</h2>
+  <p style="color: #b5483a; font-size: 20px; font-weight: bold;">
+    This paragraph uses inline styles: red text, larger size and bold weight.
+  </p>
+  <p style="color: #14463c; font-family: 'Courier New', monospace; letter-spacing: 2px;">
+    This paragraph uses a monospace font with extra letter spacing.
+  </p>
+  <p style="text-align: right; font-style: italic; color: #555555;">
+    This paragraph is aligned to the right and written in italics.
+  </p>
+
+  <!-- Background colors -->
+  <h2>Background Colors</h2>
+  <p style="background-color: #cfe8df; padding: 10px;">Light green background.</p>
+  <p style="background-color: #fbd9d3; padding: 10px;">Light red background.</p>
+  <p style="background-color: #14463c; color: #ffffff; padding: 10px;">
+    Dark green background with white text.
+  </p>
+
+  <!-- Borders -->
+  <h2>Border Properties</h2>
+  <p class="note">A solid thick border on the left side only.</p>
+  <p class="dashed-box">A dashed border around the whole paragraph.</p>
+  <p class="double-box">A double border with extra padding inside.</p>
+  <p style="border: 2px dotted #14463c; padding: 10px;">
+    A dotted border added with an inline style.
+  </p>
+
+  <!-- Footer -->
+  <footer>
+    <p style="margin: 0;">Week 1 Assignment | HTML Structure &amp; Basic Tags | Made by [Your Name]</p>
+  </footer>
+
+</body>
+
+</html>
